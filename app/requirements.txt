@@ -1,0 +1,27 @@
+# Core framework
+fastapi
+uvicorn[standard]
+
+# Database (async)
+sqlalchemy>=2.0
+asyncpg
+
+# Migrations
+alembic
+
+# Config / env
+pydantic-settings
+
+# Auth
+python-jose[cryptography]
+passlib[bcrypt]
+
+# Validation / parsing
+pydantic
+
+# Logging (optional enhancement)
+python-json-logger
+
+# Dev / testing (optional but recommended)
+pytest
+httpx
