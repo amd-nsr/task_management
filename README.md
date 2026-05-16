@@ -1,4 +1,4 @@
-# Task Management API
+# Task Management API & MCP
 
 Production-oriented backend for team task and project management. The service exposes a REST API for users, projects, tasks, and comments, with JWT authentication, role-based project membership, and an optional MCP (Model Context Protocol) layer for programmatic and agent-driven workflows.
 
